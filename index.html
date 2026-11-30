@@ -1041,7 +1041,7 @@ document.getElementById('app').addEventListener('click',e=>{
  if(a==='close'){emer=null;renderOverlay();return;}
  if(a==='ok-after'){emer=null;toast(`We told ${EMERGENCY.join(', ')} and 911 you’re okay`);renderOverlay();return;}
  // quick checks
- if(a==='ck-slip-yes'){toast('Saved · others will be warned here');closeCheck();render();return;}
+ if(a==='ck-slip-yes'){toast('Saved · others will be warned here');speak('Saved! Other people will be warned here.');closeCheck();render();return;}
  if(a==='ck-slip-no'){const id=S.check&&S.check.hid;S.hazards=S.hazards.filter(h=>h.id!==id);S.slips=Math.max(0,S.slips-1);toast('Thanks · not added to the map');closeCheck();render();return;}
  if(a==='ck-help'){closeCheck();fall('check');return;}
  if(a==='ck-break'){openCheck({kind:'breakpick'});return;}
