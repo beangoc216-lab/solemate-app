@@ -430,7 +430,7 @@ function routeNow(){for(const h of S.hazards){if(!['up','down','slope'].includes
 const terrainNow=()=>S.slopeForced||(S.mount==='sock'?(S.sensUp?'up':routeNow()):S.slope);
 function nextHazard(){let best=null;for(const h of S.hazards)if(ALERT_TYPES.includes(h.type)&&(!best||ahead(h)<ahead(best)))best=h;return best;}
 function checkHazards(){const L=lap();for(const h of S.hazards){if(!ALERT_TYPES.includes(h.type))continue;const d=h.pos-pos();
- if(d>ALERT_M&&d<=EARLY_M&&h.earlyLap!==L){h.earlyLap=L;alertHazard(h,d,true);}
+ if(d>ALERT_M&&d<=EARLY_M&&h.earlyLap!==L&&nextHazard()===h){h.earlyLap=L;alertHazard(h,d,true);}
  else if(d>0&&d<=ALERT_M&&h.lap!==L){h.lap=L;h.earlyLap=L;alertHazard(h,d,false);}}}
 const EARLY={ice:'Ice in about 20 metres.',up:'Uphill in about 20 metres.',down:'Downhill in about 20 metres.',slope:'Steep slope in about 20 metres.'};
 const MSG={ice:'Ice ahead. Slow down and take short, flat steps.',up:'Uphill ahead. Short steps.',down:'Downhill ahead. Slow down.',slope:'Steep slope ahead. Take it easy.',uneven:'Rocky ground ahead. Watch your step.'};
@@ -741,7 +741,7 @@ function trekHTML(){const t=S.trek;
  ${t.members.length?t.members.map(row).join(''):`<p class="small" style="padding:8px 0">Waiting for people to scan…</p>`}
  ${iAmAdmin&&S.addOpen?`<div class="mtile">${Object.keys(PEOPLE).filter(k=>!t.members.includes(k)&&t.admin!==k).map(k=>`<div class="lrow"><div class="av" style="background:${PEOPLE[k].c}" aria-hidden="true">${k[0]}</div><div class="tx"><b>${k}</b><span>${PEOPLE[k].rel}</span></div><button class="pm add" data-act="add-${k}" aria-label="Add ${k}">+</button></div>`).join('')||'<p class="small">Everyone is in the group.</p>'}<button class="btn full" data-act="add-close">Done</button></div>`:''}
  <button class="btn" data-act="grp-leave" style="display:block;width:100%;margin:4px 0 0;border-radius:24px;text-align:center;color:#FF8173;background:rgba(210,63,47,.16)">${iAmAdmin?'End group':'Leave group'}</button>`;}
-function buddyHTML(){const t=S.trek,has=t&&t.members.length,gt=has?(S.grpTab||'members'):'members';return`<div class="hdr"><div><h1 class="hT">${t?t.name:'Group'}</h1>${t?`<div class="hS">Code ${t.code} · ${t.members.length+1} people · ${S.dest||'River Valley Trail'}</div>`:''}</div>${t?`<button class="circ w" data-act="grp-qr" aria-label="${S.showQR?'Hide':'Show'} QR code" style="width:48px;height:48px">${F('qr',20,'#111')}</button>`:''}</div>
+function buddyHTML(){const t=S.trek,has=t&&t.members.length,gt=has?(S.grpTab||'members'):'members';return`<div class="hdr"><div><h1 class="hT">${t?t.name:'Group'}</h1>${t?`<div class="hS">Code ${t.code} · ${t.members.length+1} ${t.members.length?'people':'person'} · ${S.dest||'River Valley Trail'}</div>`:''}</div>${t?`<button class="circ w" data-act="grp-qr" aria-label="${S.showQR?'Hide':'Show'} QR code" style="width:48px;height:48px">${F('qr',20,'#111')}</button>`:''}</div>
  ${has?`<div class="seg" role="tablist" aria-label="Group view" style="margin-bottom:12px">${[['members','Members'],['map','Map']].map(([k,l])=>`<button role="tab" aria-selected="${gt===k}" data-act="gtab-${k}" class="${gt===k?'sel':''}">${l}</button>`).join('')}</div>`:''}
  ${gt==='map'?`${mapHTML(true)}<button class="btn coral full" data-act="find-all" style="display:flex;align-items:center;justify-content:center;gap:8px">${F('cam',17,'#fff')} See everyone’s footsteps in AR</button>`:trekHTML()}
  <div style="height:60px"></div>`;}
