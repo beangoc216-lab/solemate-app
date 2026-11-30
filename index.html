@@ -504,7 +504,7 @@ function familyText(src){const w=WHY[src]||WHY.fall;const mv=S.lastStepT?Math.ma
 const nowHM=()=>new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
 function fall(src){if(emer)return;closeCheck();const w=WHY[src]||WHY.fall;emer={state:'ask',stage:0,src,w,t0:Date.now(),last:-99};alarmTick();emer.iv=setInterval(alarmTick,1000);renderOverlay();}
 function alarmTick(){if(!emer||emer.state!=='ask')return;const e=(Date.now()-emer.t0)/1000,w=emer.w;
- if(e-emer.last>=6){emer.last=e;chime();speak(emer.stage?'Are you okay? We told your family. Tap I am okay.':w.t+' Tap I am okay.',350);}
+ if(e-emer.last>=6){emer.last=e;chime();speak(emer.stage?'I have sent your location to '+EMERGENCY.join(' and ')+'. Tap cancel if you are okay.':w.t+' Tap I am okay.',350);}
  if(e>=w.e1&&emer.stage<1){emer.stage=1;S.alertsSent.unshift(nowHM());renderOverlay();}
  if(w.e2&&e>=w.e2&&emer.stage<2)helpNow();}
 function helpNow(){if(!emer)return;clearInterval(emer.iv);if(emer.stage<1)S.alertsSent.unshift(nowHM());emer.stage=2;emer.state='sent';
