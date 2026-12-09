@@ -1,0 +1,163 @@
+{
+"s03": [],
+"s04": [],
+"s05": [],
+"s06": [],
+"s07": [],
+"s08": [
+{
+"ov": null,
+"add": "[ADD PHOTO OF THE AR DEMO]",
+"x": 1384,
+"y": 473.078125,
+"w": 410,
+"h": 200
+}
+],
+"s09": [
+{
+"ov": null,
+"add": "[ADD: who you observed or talked to, where, and 2\u20133 things they said about walking on ice, slopes or trails]",
+"x": 1002,
+"y": 904.375,
+"w": 792,
+"h": 67.625
+}
+],
+"s10": [],
+"s11": [],
+"s12": [
+{
+"ov": "https://assets.newatlas.com/dims4/default/cdcdf9b/2147483647/strip/true/crop/5442x2857+0+385/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2F87%2F0b0a1c3d4598ab75ab2e7bdbd78c%2Fhoto201.jpeg&na.image_optimisation=0",
+"add": null,
+"x": 446.390625,
+"y": 319.875,
+"w": 326.40625,
+"h": 190
+},
+{
+"ov": "https://sites.duke.edu/dukesail/files/2026/01/IoT1-1024x327.png",
+"add": null,
+"x": 796.796875,
+"y": 319.875,
+"w": 326.390625,
+"h": 190
+},
+{
+"ov": "https://moticon.com/wp-content/uploads/2025/01/img-4-opengo-sensor-insoles-hero-v5.jpg",
+"add": null,
+"x": 1147.1875,
+"y": 319.875,
+"w": 326.40625,
+"h": 190
+},
+{
+"ov": "https://cdsassets.apple.com/live/7WUAS350/images/health/watchos-26-series-10-fall-detection-notification.png",
+"add": null,
+"x": 1497.59375,
+"y": 319.875,
+"w": 326.40625,
+"h": 190
+}
+],
+"s13": [
+{
+"ov": "https://images.ctfassets.net/nywvtjnh7p05/c0dd980834f574f9c82524f9e9a78d0df/82843615d8ab2271cd81aa6263a2ced5/Crash_Detection_D.jpg",
+"add": null,
+"x": 96,
+"y": 319.875,
+"w": 326.390625,
+"h": 190
+},
+{
+"ov": "https://s34824.pcdn.co/en-CA/blog/wp-content/uploads/2025/01/inreach-messenger-plus-header-image.jpg",
+"add": null,
+"x": 446.390625,
+"y": 319.875,
+"w": 326.40625,
+"h": 190
+},
+{
+"ov": "https://9to5google.com/wp-content/uploads/sites/4/2019/12/waze_android_app_1.jpg?quality=82&strip=all&resize=1200,628",
+"add": null,
+"x": 796.796875,
+"y": 319.875,
+"w": 326.390625,
+"h": 190
+},
+{
+"ov": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/20170823_Levis_Jacquard_7370_RG_iB1VnFD.width-1300.jpg",
+"add": null,
+"x": 1497.59375,
+"y": 319.875,
+"w": 326.40625,
+"h": 190
+}
+],
+"s14": [],
+"s15": [
+{
+"ov": "https://drive.google.com/uc?export=view&id=1UTWAldl1slQeMAo7UvZJ_RoWRW9xQmyU",
+"add": null,
+"x": 96,
+"y": 319.875,
+"w": 760,
+"h": 570
+},
+{
+"ov": "https://drive.google.com/uc?export=view&id=1Iofn1vYa0Kz-lul2LP2V8Efjaphj0KJ2",
+"add": null,
+"x": 880,
+"y": 319.875,
+"w": 440,
+"h": 570
+}
+],
+"s16": [],
+"s17": [],
+"s18": [],
+"s19": [],
+"s20": [
+{
+"ov": "https://drive.google.com/uc?export=view&id=1KRCQ5dxtyIkc45-XTEiqHk6LvgfGlUK6",
+"add": null,
+"x": 96,
+"y": 319.875,
+"w": 420,
+"h": 560
+},
+{
+"ov": "https://drive.google.com/uc?export=view&id=1JdAcyfB82Om1V-tmnoVX79RJMFRKBCH_",
+"add": null,
+"x": 540,
+"y": 319.875,
+"w": 840,
+"h": 560
+}
+],
+"s21": [],
+"s22": [],
+"s23": [],
+"s24": [
+{
+"ov": null,
+"add": "[ADD SCREENSHOTS OF THESE PROMPTS, AND OF ANY AI TOOLS YOUR TEAMMATES USED]",
+"x": 96,
+"y": 717.25,
+"w": 1728,
+"h": 240
+}
+],
+"s25": [
+{
+"ov": null,
+"add": "Strengths: [ADD]. Challenges: [ADD]. Strategy: [ADD].",
+"x": 974,
+"y": 771.453125,
+"w": 820,
+"h": 70
+}
+],
+"s26": [],
+"s27": []
+}
