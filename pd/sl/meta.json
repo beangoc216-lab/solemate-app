@@ -4,26 +4,8 @@
 "s05": [],
 "s06": [],
 "s07": [],
-"s08": [
-{
-"ov": null,
-"add": "[ADD PHOTO OF THE AR DEMO]",
-"x": 1384,
-"y": 473.078125,
-"w": 410,
-"h": 200
-}
-],
-"s09": [
-{
-"ov": null,
-"add": "[ADD: who you observed or talked to, where, and 2\u20133 things they said about walking on ice, slopes or trails]",
-"x": 1002,
-"y": 904.375,
-"w": 792,
-"h": 67.625
-}
-],
+"s08": [],
+"s09": [],
 "s10": [],
 "s11": [],
 "s12": [
@@ -148,16 +130,7 @@
 "h": 240
 }
 ],
-"s25": [
-{
-"ov": null,
-"add": "Strengths: [ADD]. Challenges: [ADD]. Strategy: [ADD].",
-"x": 974,
-"y": 771.453125,
-"w": 820,
-"h": 70
-}
-],
+"s25": [],
 "s26": [],
 "s27": []
 }
